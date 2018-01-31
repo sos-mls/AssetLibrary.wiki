@@ -1,5 +1,3 @@
-# Testing with PHPUnit #
-
 To test the AssetLibrary it is assumed that PHPUnit is installed along with imagick for PHP.
 
 ## Run TestCases ##
