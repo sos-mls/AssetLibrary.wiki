@@ -1,5 +1,3 @@
-# Usage #
-
 The AssetLibrary contains a File and Action strategy. The file strategy dictates how to handle a file given a list of Actions. The action strategy dictates how to manipulate a given file. Currently there is only one Image Handling. The namespace for the AssetLibrary is Asset.
 
 ## Image Files ##
