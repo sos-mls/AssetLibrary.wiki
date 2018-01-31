@@ -1,4 +1,4 @@
-Creates assets from a given file and a list of actions.
+The AssetLibrary is a PHP library that creates assets from a given file and a list of actions.
 
 Refer to the Wiki for:
 
